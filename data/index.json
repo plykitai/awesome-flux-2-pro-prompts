@@ -1,0 +1,43 @@
+{
+  "schema_version": "plykit-awesome-prompts-v1",
+  "repo_name": "awesome-flux-2-pro-prompts",
+  "model_slug": "flux",
+  "official_model_name": "FLUX 2 Pro",
+  "official_maker": "Black Forest Labs",
+  "canonical_url": "https://plykit.ai/flux",
+  "modes": [
+    "text_to_image"
+  ],
+  "credit_summary_en": "The page displays a starting price of 80 credits. Check live upfront credit quotes in the /flux composer before submitting; technical or safety-check failures auto-refund 100%.",
+  "prompt_count": 4,
+  "prompts": [
+    {
+      "id": "linen-glass",
+      "title_en": "Glass & linen",
+      "title_zh": "玻璃与亚麻",
+      "mode": "quick-start",
+      "file": "prompts/linen-glass.md"
+    },
+    {
+      "id": "room-layout",
+      "title_en": "Precise composition",
+      "title_zh": "精确空间构图",
+      "mode": "quick-start",
+      "file": "prompts/room-layout.md"
+    },
+    {
+      "id": "cafe-sign",
+      "title_en": "Short storefront sign",
+      "title_zh": "店铺短招牌",
+      "mode": "quick-start",
+      "file": "prompts/cafe-sign.md"
+    },
+    {
+      "id": "portrait-poster",
+      "title_en": "Vertical poster",
+      "title_zh": "竖版海报",
+      "mode": "quick-start",
+      "file": "prompts/portrait-poster.md"
+    }
+  ]
+}
